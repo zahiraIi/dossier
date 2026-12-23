@@ -1,6 +1,8 @@
-# Outreach Rules, Super Prompts & Swipe File
+# Outreach Rules & Prompts
 
-Use this file in **Mode 2 (Drafting)** after a Mode 1 Handoff Brief passes manual link verification. Every rule, prompt, and swipe here is domain-agnostic and pulls personal details exclusively from `profile.md` and `experience_bank.md`.
+Use this file in **Mode 2 (Drafting)** after a Mode 1 Handoff Brief passes manual link verification. Personal details come only from `profile.md` and `experience_bank.md`, or from the resume and profile your agent already has. Examples live in `swipes.md`; weak vs. strong lines live in `rewrites.md`.
+
+**Routes:** A = company question, B = person, C = direct role ask (see `AGENTS.md`). The 8 rules apply to all three. The two prompts below are for route A. For B and C, use the rules plus the two closest swipes.
 
 ## Core Structure (Direct-Response Awareness)
 
@@ -13,15 +15,25 @@ Every message follows a 4-beat structure built for skeptical, mobile-first reade
 3. **Earned substance + open question:** Adds at most one tight line of relevant experience (if it directly earns the question) and asks about an unsolved tradeoff.
 4. **Low-friction CTA:** Easy to say yes to on a phone screen without opening a calendar link or PDF.
 
+For routes B and C, the reason for writing goes in the first two paragraphs. Do not make a reader guess that the user wants a job.
+
+Do not let every message share one skeleton. Vary the opening and order to match the chosen swipes.
+
 ---
 
 ## The 8 Core Rules
 
 1. **Conversational opener:** Open face to face using the exact intro saved in `profile.md` (for example: `"Hey [First Name], my name is [Your Name], I'm a [role/status] working on [domain]."`). Never include forbidden disclosures (such as an exact graduation date or GPA) or filler like "I hope this finds you well."
-2. **Verifiable hook, zero flattery:** Lead with one specific observation from a primary source (repo issue, doc page, changelog, public product flow, or named competitor). Zero praise ("huge fan," "love what you're building," "impressive," "exciting").
-3. **Unsolved question, no answered FAQs:** Target an open issue, undocumented default, or active strategic tradeoff. Never ask something already answered on their landing page, pricing FAQ, or docs.
+2. **Verifiable hook, no generic praise:** Lead with one specific observation from a primary source (repo issue, doc page, changelog, public product flow, or named competitor). Cut empty praise ("huge fan," "love what you're building," "impressive," "exciting"). A true, specific line about how their work helped the user is fine.
+3. **A question worth answering:** Never ask something they already answered publicly. For route A, target an open issue, undocumented default, or active strategic tradeoff. For B, ask something only this person can answer. For C, ask about the role directly.
 4. **Observation vs. diagnosis:** State only what is publicly observable. Never diagnose their business as "broken," "losing conversions," or "cannibalizing revenue" without internal data. Turn any tension into an open question.
-5. **Low-friction CTA, zero attachments:** Close with an easy ask (for example, `"Would love to hop on a short call this week."` or an async Door-Opener swap). Never attach a PDF resume or drop cold links on Touch 1 unless explicitly requested.
+5. **Fit the ask to the person, zero attachments:** Ask for interest before time. Use one ask only.
+   - Stranger, busy: a one-line answer, or "want me to send it?"
+   - Peer or alum: one specific question.
+   - Small-company founder, route C: whether they would consider the role.
+   - Already replied: a short call, with times.
+   - Links: at most ONE, only if it is work made for them or directly proves the point. No resume, portfolio homepage, or calendar link on Touch 1 unless they ask for it. `profile.md` can be stricter.
+   - Evidence: [Gong](https://www.gong.io/blog/cold-email-stats) reports that asking for interest performs best in cold sales email. Job outreach is different, so treat it as a starting point and check it against your own log.
 6. **Experience cap:** Never regurgitate a resume. Include at most ONE blunt, factual sentence from `experience_bank.md`, and only if it directly earns the question. If nothing fits tightly, omit experience completely.
 7. **Voice and mobile caps:** Zero em dashes. Short sentences and natural contractions. Read-aloud test: cut every phrase you would not say in a coffee shop.
    - Short DM target: **60 to 80 words** (hard max 80).
@@ -47,13 +59,13 @@ STRICT RULES (violating any rule is a failure):
 4. Core Question: Ask ONE sharp question about a tradeoff or gap that is publicly open or unanswered in their docs.
 5. Structure: Hook (verified observation) -> Substance (1 crisp line showing why the tradeoff matters, strictly factual) -> Question -> Low-friction CTA.
 6. Experience Cap: Include at most ONE blunt sentence from `experience_bank.md`, and ONLY if it directly earns the question. Otherwise omit completely.
-7. CTA + Zero Attachments: Use the default CTA from `profile.md` (no PDFs, no cold links on Touch 1). Also provide one "Door-Opener CTA" swap ("Happy to send over my notes if useful.").
+7. CTA + Zero Attachments: Use ONE ask that fits the person (rule 5 above). No PDFs. At most one link, only if it directly proves the point. Also provide one "Door-Opener CTA" swap ("Happy to send over my notes if useful.").
 8. Length & Voice: 60 to 80 words total (hard max 80). Zero em dashes. Short sentences. Plain spoken voice matching `profile.md`. Avoid all banned words.
 9. Verification Gate: Use ONLY verified facts from the Handoff Brief and user notes. Do NOT invent flags, metrics, issues, or architecture. If the input lacks a sharp open tension, STOP and list what is missing.
 
 OUTPUT FORMAT:
 1. Fact & Gap Gate: List every claim used and verify it matches the input. Flag any inference or missing detail.
-2. Final DM (Default CTA) + exact word count.
+2. Final DM + exact word count.
 3. Door-Opener CTA Variant (1-line swap).
 4. Read-Aloud & 8-Rule Audit: Cut any stiff phrasing, confirm zero em dashes, and mark Pass/Fail on every rule.
 ```
@@ -73,7 +85,7 @@ STRICT RULES (violating any rule is a failure):
 3. Hook (Artifact + Competitor): Connect ONE verifiable public product/doc/changelog fact to ONE named competitor overlap or clear public tradeoff. Zero flattery.
 4. No Armchair Strategy Guesses: Separate verified facts from hypotheses. Do NOT invent claims about revenue loss, credit cannibalization, churn, or internal roadmap. Jump straight from the two verified facts to an open question.
 5. Substance & Core Question: Deliver 1 to 2 tight sentences grounded purely in observed facts (plus at most ONE blunt line from `experience_bank.md` if it directly earns the question). End the body with ONE high-signal question about an unsolved strategic or technical tradeoff.
-6. CTA + Zero Attachments: Use the low-friction CTA from `profile.md`. Never attach a resume or ask "are you hiring?" Include one ultra-low-friction Door-Opener CTA alternative ("Worth comparing notes over email?").
+6. CTA + Zero Attachments: Use ONE ask that fits the person (rule 5 above). Never attach a resume or ask "are you hiring?" Include one ultra-low-friction Door-Opener CTA alternative ("Worth comparing notes over email?").
 7. Length & Voice: 85 to 115 words for the body (hard max 120). Zero em dashes. Short sentences, natural contractions. Match `profile.md` voice and avoid all banned words.
 8. Verification Gate: Every product, pricing, release, or competitor claim must match the verified Handoff Brief. If the brief lacks a real tradeoff, STOP and state what manual check is needed.
 
@@ -101,69 +113,6 @@ Fresh verified detail on Day 5: [Paste]
 
 ---
 
-## Anonymized Swipe File
-
-Treat these as structural blueprints, never copy-paste scripts. Every bracket must be replaced with a fact verified directly against the target's live public pages.
-
-### Swipe 1: Technical DM (with earned 1-liner)
-
-> Hey [First Name], my name is [Your Name], I'm a [role/status] working on [domain].
->
-> I read through your API docs and noticed your default pipeline chunks PDFs by fixed token windows. On a recent project with dense tables, fixed windows split headers mid-row and dropped recall.
->
-> Are you handling layout-aware parsing in-house, or leaving pre-processing to callers?
->
-> Would love to hop on a short call this week.
-
-*Door-Opener swap:* `Happy to send over a quick repro test if that's helpful.`
-
-*Why it works:* Opens like a human, cites one verifiable doc default, earns the question with one short experience line, and asks about an active technical fork.
-
-### Swipe 2: Product / Non-Engineering DM (no experience line)
-
-> Hey [First Name], my name is [Your Name], I'm a [role/status] working on [domain].
->
-> I walked through your public signup flow and pricing page today. The self-serve tier lists usage caps, though the billing FAQ does not specify whether failed API retries count against monthly quotas.
->
-> Are you counting failed calls as billable right now, or still working out how to meter retries?
->
-> Would love to hop on a short call this week.
-
-*Door-Opener swap:* `Happy to send the two screens where it was unclear if useful.`
-
-*Why it works:* Zero forced resume line, pure observation without accusing the company of hurting signups, and targets a concrete detail any product owner cares about.
-
-### Swipe 3: Founder / CEO Cold Email (artifact + named competitor)
-
-**Subject options:**
-- `local pdf parsing vs hosted tier plans` *(7 words, 38 chars)*
-- `pricing overlap between self-host and cloud` *(6 words, 43 chars)*
-- `hosted tier wedge after local cli launch` *(7 words, 40 chars)*
-
-> Hey [First Name],
->
-> My name is [Your Name], I'm a [role/status] focused on [domain].
->
-> Your changelog shows native builds now support optional local processing before calling the hosted API. Meanwhile, [Competitor] offers an open-source, self-hosted alternative under a permissive license without a managed search layer.
->
-> You focused recent releases on higher-level data integrations. For smaller teams that do not need those integrations yet, what pulls them onto the hosted tier instead of running locally?
->
-> Would love to hop on a short call to hear how you think about it.
->
-> [Your Name]
-
-*Door-Opener swap:* `Worth trading a couple quick notes over email?`
-
-*Why it works:* Connects two verified public facts directly to a sharp strategic question without inventing guesses about internal revenue or churn.
-
-### Swipe 4: Day 5 Follow-Up
-
-> Hey [First Name], bumping this once in case it got buried. Saw issue #[number] is still unassigned, happy to send a minimal repro if it helps.
-
-*Why it works:* Under 30 words, zero guilt, adds fresh status confirmation, and gives an easy yes/no reply path.
-
----
-
 ## Pre-Send Read-Aloud Checklist
 
 Before hitting send, run this 20-second check:
@@ -172,5 +121,9 @@ Before hitting send, run this 20-second check:
 - [ ] Zero em dashes and zero banned AI phrases.
 - [ ] Every URL, issue status, parameter name, and competitor claim was manually verified today.
 - [ ] No diagnosis presented as fact (keep observations separate from guesses).
-- [ ] No PDF resume attached and no unrequested cold links on Touch 1.
+- [ ] No PDF resume. At most one link, and it directly proves the point.
+- [ ] For routes B and C, the reason for writing is clear by the second paragraph.
+- [ ] Two swipes named, structure borrowed, no sentences copied.
+- [ ] Every claim about the user is true.
+- [ ] The user approved this exact message and recipient.
 - [ ] Fits on a single mobile screen without scrolling (DM under 80 words, email body under 120 words).

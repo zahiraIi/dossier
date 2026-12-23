@@ -22,7 +22,8 @@ STATUS: [UNFILLED]
 - Voice Description: [UNFILLED]
 - Short DM Word Limit: 60 to 80 words
 - Cold Email Word Limit: 85 to 115 words
-- Default CTA: Would love to hop on a short call this week.
+- Default CTA: Fit the ask to the person (rule 5 in `rules.md`)
+- Links on Touch 1: At most one, only if it directly proves the point
 - Punctuation Rules: Zero em dashes. Short sentences.
 - Extra Banned Words: delve, leverage, landscape, streamline, navigate, resonate, cutting-edge, curious, innovative, synergy, trajectory, reaching out, I came across, passionate, great fit, pick your brain
 
